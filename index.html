@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Censo 2023 Uruguay</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <div id="contenedor">
+    <div id="cabezal" class="clearfix">
+      <img id="logo" src="https://p1.develotion.com/2023_03/logo.jpg" alt="logo">
+      <ul id="navPrincipal">
+
+        <li id="btnSeccionInicio" class="btn censista invitado">
+          <a>INICIO</a>
+        </li>
+        <li id="btnSeccionHistoria" class="btn censista invitado">
+          <a>CENSO 2023</a>
+        </li>
+        <li id="btnSeccionEstadisticasGeneral" class="btn censista invitado">
+          <a>ESTADISTICAS</a>
+        </li>
+        <li id="btnSeccionAyuda" class="btn censista invitado">
+          <a>AYUDA</a>
+        </li>
+      </ul>
+      <div id="aux">
+        <li id="btnSeccionInicioSesion" class="btn censista"> <a>Iniciar Sesión</a> </li>
+        <li id="btnSeccionInicio" class="btn censista"> <a>Cerrar Sesión</a></li>
+        <li id="btnSeccionTblPersonasValidadas" class="btn censista"> <a>Documentos sin validar</a></li>
+
+        <p>Prueba</p>
+      </div><!-- FIN AUX -->
+    </div><!-- FIN CABEZAL -->
+    <div id="contenido">
+
+      <div id="seccionInicio" class="seccion">
+        <h2>¡Te damos la bienvenida al censo digital de población 2023!</h2>
+        <p>Estamos encantados de contar con su participación en este registro que nos permitirá conocer mejor nuestra
+          población. Su colaboración es fundamental para construir un futuro más inclusivo y basado
+          en datos confiables.
+          <br>Gracias por unirse a nosotros y ser parte fundamental del proceso de recopilación de información
+          demográfica.
+        </p>
+        <br>
+        <input type="button" value="Comenzar Censo" id="btnComenzarCenso" class="centered-button">
+        <br>
+        <br>
+        <input type="button" value="Soy censista" id="btnCensista" class="centered-button">
+        <br>
+        <br>
+        <img src="https://p1.develotion.com/2023_03/foto1.webp">
+        <br>
+      </div>
+      <div id="seccionRegistro" class="seccion">
+        <h3> Registro de Personal Censal</h3>
+
+        <p> Para continuar le solicitamos que complete los siguientes campos:</p>
+
+        <label for="txtName">Nombre:</label>
+        <br>
+        <input type="text" id="txtName">
+        <br>
+        <br>
+        <label for="txtUser">ID de usuario</label>
+        <br>
+        <input type="text" id="txtUser">
+        <br>
+        <br>
+        <label for="txtClave">Contraseña:</label>
+        <br>
+        <input type="password" id="txtClave">
+        <br>
+        <br>
+        <input type="button" value="REGISTRAR" id="btnRegistro">
+        <br>
+        <p id="parrafo"> </p>
+        <br>
+        <p id="contraseña">La contraseña debe cumplir con las siguientes caracteristicas:<br>
+          • Longitud minima 5 caracteres<br>
+          • Utilizar al menos una mayúscula<br>
+          • Utilizar al menos una minúscula<br>
+          • Debe contener al menos un número<br>
+        </p>
+
+      </div>
+      <div id="seccionInvitado" class="seccion">
+        <h1> ¡Bienvenidos al censo digital 2023!</h1>
+        <label for="slcIng">Ingrese una opción: </label>
+        <br>
+        <select name="slcOpciones" id="slcOpciones">
+          <option value="def">Seleccione</option>
+          <option value="NC">Nuevo Censo</option>
+          <option value="MD">Modificar Censo</option>
+          <option value="ED">Eliminar datos</option>
+        </select>
+        <br>
+        <label for="txtUsuario">Número de documento:</label>
+        <br>
+        <input type="text" id="txtUsuario">
+        <br>
+        <br>
+        <input type="button" value="INGRESAR" id="btnIngresar">
+        <br>
+        <p id="pMensaje"></p>
+      </div>
+      <div id="seccionCenso" class="seccion">
+        <h3> A continuación, por favor complete los datos de la persona que será censada</h3>
+
+        <label for="txtNombre">Nombre:</label>
+        <br>
+        <input type="text" id="txtNombre">
+        <br>
+        <label for="txtApellido">Apellido:</label>
+        <br>
+        <input type="text" id="txtApellido">
+        <br>
+        <label for="txtEdad">Edad:</label>
+        <br>
+        <input type="text" id="txtEdad">
+        <br>
+        <label for="txtDocumento">Documento:</label>
+        <br>
+        <input type="text" id="txtDocumento">
+        <br>
+        <label for="slcDpto"> Departamento: </label>
+        <br>
+        <select name="slcDpto" id="slcDpto">
+          <option value="sel"> Seleccionar...</option>
+          <option value="artigas"> ARTIGAS </option>
+          <option value="canelones"> CANELONES </option>
+          <option value="cerro largo"> CERRO LARGO </option>
+          <option value="colonia"> COLONIA </option>
+          <option value="durazno"> DURAZNO </option>
+          <option value="flores"> FLORES </option>
+          <option value="florida"> FLORIDA </option>
+          <option value="lavalleja"> LAVALLEJA</option>
+          <option value="maldonado"> MALDONADO </option>
+          <option value="montevideo"> MONTEVIDEO </option>
+          <option value="paysandu"> PAYSANDU </option>
+          <option value="rio negro"> RIO NEGRO </option>
+          <option value="rivera"> RIVERA </option>
+          <option value="rocha"> ROCHA </option>
+          <option value="salto"> SALTO </option>
+          <option value="san jose"> SAN JOSE </option>
+          <option value="soriano"> SORIANO </option>
+          <option value="tacuarembo"> TACUAREMBO </option>
+          <option value="treinta y tres"> TREINTA Y TRES </option>
+        </select>
+        <br>
+        <label for="slcOcupacion">Ocupacion:</label>
+        <br>
+        <select name="slcOcupacion" id="slcOcupacion">
+          <option value="sel2"> Seleccione</option>
+          <option value="dep"> DEPENDIENTE </option>
+          <option value="ind"> INDEPENDIENTE </option>
+          <option value="est"> ESTUDIANTE </option>
+          <option value="noTr"> NO TRABAJA </option>
+        </select>
+        <br>
+        <br>
+        <input type="button" value="GUARDAR" id="btnGuardar">
+        <br>
+        <p id="p"></p>
+      </div>
+      <div id="seccionHistoria" class="seccion">
+        <h3> Historia </h3>
+        <br>
+        <p>Cada censo representa un momento histórico del país y la mirada de la época en la que se realiza: cómo se
+          implementa, qué interesa conocer, qué se pregunta, cómo se obtiene esa información y los avances tecnológicos
+          disponibles.
+          <br>Actualizar la información sobre la cantidad, distribución territorial y características principales de las
+          viviendas, hogares y habitantes del país. En este sentido, es la única fuente de datos que provee información
+          desagregada territorialmente a nivel de áreas pequeñas.
+        </p>
+      </div>
+      <div id="seccionInicioSesion" class="seccion">
+        <h2> Ingreso Censistas</h2>
+        <label for="txtId">ID de Usuario:</label>
+        <br>
+        <input type="text" id="txtId">
+        <br><br>
+        <label for="txtPass">Contraseña:</label>
+        <br>
+        <input type="password" id="txtPass">
+        <br>
+        <br>
+        <input type="button" value="CONTINUAR" id="btnContinuar"> <p><a href="#SeccionOlvidoContrasenia" id="btnOlvidoContrasenia">¿Olvido su contraseña?</a></p>
+        <br>
+        
+        <p>Si no se encuentra registrado, haga click <a href="" id="btnCambiarASeccionRegistro">aquí</a></p>
+        <p id="pArrafo"></p>
+      </div>
+      <div id="seccionOpcionesCensista" class="seccion">
+        <h3>Seleccione una gestion a realizar</h3>
+        <select name="slcOption" id="slcOption">
+          <option value="xx">Seleccione..</option>
+          <option value="val">Validar censo</option>
+          <option value="rea">Reasignar persona</option> <!-- completar censo invitado -->
+          <option value="datEst"> Información estadística</option>
+        </select>
+        <br>
+        <br><input type="button" value="Siguiente" id="btnSiguiente">
+        <br>
+        <br>
+        <p>Si quiere realizar un nuevo censo <a href="#SeccionIngresoDatosCensista" id="btnCambioSeccion"> hace click aca</a></p>
+      </div>
+
+
+      <div id="seccionAgradecimiento" class="seccion">
+        <h1>¡Gracias por completar el censo digital de ciudadanos 2023!</h1>
+        <br>
+        <h3> La información ingresada ha sido guardada exitosamente. Agradecemos su colaboración. Tenga en cuenta que
+          los datos serán utilizados con fines estadísticos. </h3>
+        <br>
+        <input type="button" value="Finalizar" id="btnFinalizar" class="centered-button">
+
+      </div>
+
+      <div id="seccionModificarDatos" class="seccion">
+        <h2>Ingrese los datos correctamente</h2>
+        <label for="txtNombreModificar">Nombre:</label>
+        <br>
+        <input type="text" id="txtNombreModificar">
+        <br>
+        <label for="txtApellidoModificar">Apellido:</label>
+        <br>
+        <input type="text" id="txtApellidoModificar">
+        <br>
+        <label for="txtEdadModificar">Edad:</label>
+        <br>
+        <input type="text" id="txtEdadModificar">
+        <br>
+        <label for="txtDocumentoModificar">Documento:</label>
+        <br>
+        <input type="text" id="txtDocumentoModificar">
+        <br>
+        <label for="slcDptoModificar"> Departamento: </label>
+        <br>
+        <select name="slcDptoModificar" id="slcDptoModificar">
+          <option value="sel"> Seleccionar...</option>
+          <option value="artigas"> ARTIGAS </option>
+          <option value="canelones"> CANELONES </option>
+          <option value="cerro largo"> CERRO LARGO </option>
+          <option value="colonia"> COLONIA </option>
+          <option value="durazno"> DURAZNO </option>
+          <option value="flores"> FLORES </option>
+          <option value="florida"> FLORIDA </option>
+          <option value="lavalleja"> LAVALLEJA</option>
+          <option value="maldonado"> MALDONADO </option>
+          <option value="montevideo"> MONTEVIDEO </option>
+          <option value="paysandu"> PAYSANDU </option>
+          <option value="rio negro"> RIO NEGRO </option>
+          <option value="rivera"> RIVERA </option>
+          <option value="rocha"> ROCHA </option>
+          <option value="salto"> SALTO </option>
+          <option value="san jose"> SAN JOSE </option>
+          <option value="soriano"> SORIANO </option>
+          <option value="tacuarembo"> TACUAREMBO </option>
+          <option value="treinta y tres"> TREINTA Y TRES </option>
+        </select>
+        <br>
+        <label for="slcOcupacionModificar">Ocupacion:</label>
+        <br>
+        <select name="slcOcupacionModificar" id="slcOcupacionModificar">
+          <option value="sel2"> Seleccione</option>
+          <option value="dep"> DEPENDIENTE </option>
+          <option value="ind"> INDEPENDIENTE </option>
+          <option value="est"> ESTUDIANTE </option>
+          <option value="noTr"> NO TRABAJA </option>
+        </select>
+        <br>
+        <br>
+        <input type="button" value="Guardar cambios" id="btnModificar">
+        <br>
+        <p id="pModificacion"></p>
+
+      </div>
+
+      <div id="seccionAyuda" class="seccion">
+        <h2>¿Qué se preguntará?</h2>
+        <p>El cuestionario censal hace referencia a características básicas de las personas, que son útiles para
+          analizar la situación sociodemográfica del país.</p>
+        <h2>¿Por qué se solicita el número de la cédula de identidad?</h2>
+        <P>El objetivo fundamental de la cédula de identidad refiere a la posibilidad de detectar respuestas duplicadas
+          en el operativo censal.
+          <br><br>
+          Al momento del registro es obligatorio ingresar el número de cédula ya que a partir de este dato es como se
+          controla que la persona informante sea mayor de 18 años y por tanto, esté habilitada a responder. En caso que
+          la persona no quiera brindar su número de cédula de identidad para acceder al cuestionario web, podrá optar
+          por responder al censista de forma presencial.
+        </P>
+
+        <h2>¿Qué haremos con los datos ingresados?</h2>
+        <p>Los datos recogidos en el Censo 2023 son anonimizados y utilizados únicamente con fines estadísticos. A
+          partir de esta información, los integrantes del proyecto elaboran el recuento oficial del número de
+          personas, que hay en Uruguay, así como las estadísticas demográficas, sociales y
+          económicas a nivel nacional y subnacional.
+          <br><br>
+          Los integrantes del proyecto consideran haber tomado todas las medidas necesarias para garantizar la seguridad
+          de la información y su privacidad durante el Censo 2023. Los datos serán encriptados durante la etapa de
+          recolección
+          y posteriormente almacenados de manera segura en una red privada.
+        </p>
+
+      </div>
+
+      <div id="seccionIngresoDatosCensista" class="seccion">
+        <input type="button" value="Volver" id="btnVolver">
+        <br>
+        <h2>Ingrese los datos de la persona que realizará el censo</h2>
+        <br>
+        <label for="txtNombreCensista">Nombre:</label>
+        <br>
+        <input type="text" id="txtNombreCensista">
+        <br>
+        <label for="txtApellidoCensista">Apellido:</label>
+        <br>
+        <input type="text" id="txtApellidoCensista">
+        <br>
+        <label for="txtEdadCensista">Edad:</label>
+        <br>
+        <input type="text" id="txtEdadCensista">
+        <br>
+        <label for="txtDocumentoCensista">Documento:</label>
+        <br>
+        <input type="text" id="txtDocumentoCensista">
+        <br>
+        <label for="slcDeptoCensista"> Departamento: </label>
+        <br>
+        <select name="slcDeptoCensista" id="slcDeptoCensista">
+          <option value="sel"> Seleccionar...</option>
+          <option value="artigas"> ARTIGAS </option>
+          <option value="canelones"> CANELONES </option>
+          <option value="cerro largo"> CERRO LARGO </option>
+          <option value="colonia"> COLONIA </option>
+          <option value="durazno"> DURAZNO </option>
+          <option value="flores"> FLORES </option>
+          <option value="florida"> FLORIDA </option>
+          <option value="lavalleja"> LAVALLEJA</option>
+          <option value="maldonado"> MALDONADO </option>
+          <option value="montevideo"> MONTEVIDEO </option>
+          <option value="paysandu"> PAYSANDU </option>
+          <option value="rio negro"> RIO NEGRO </option>
+          <option value="rivera"> RIVERA </option>
+          <option value="rocha"> ROCHA </option>
+          <option value="salto"> SALTO </option>
+          <option value="san jose"> SAN JOSE </option>
+          <option value="soriano"> SORIANO </option>
+          <option value="tacuarembo"> TACUAREMBO </option>
+          <option value="treinta y tres"> TREINTA Y TRES </option>
+        </select>
+        <br>
+        <label for="slcOcupacionCensista">Ocupacion:</label>
+        <br>
+        <select name="slcOcupacionCensista" id="slcOcupacionCensista">
+          <option value="Sel"> Seleccionar...</option>
+          <option value="Dep"> DEPENDIENTE </option>
+          <option value="Ind"> INDEPENDIENTE </option>
+          <option value="Est"> ESTUDIANTE </option>
+          <option value="NoTr"> NO TRABAJA </option>
+        </select>
+        <br>
+        <br>
+        <input type="button" value="Guardar Censo" id="btnGuardarCenso">
+        <br>
+        <p id="pMensajeCensista"></p>
+      </div>
+      <div id="seccionTblPersonasValidadas" class="seccion">
+        <h2> Personas pendientes de validar</h2>
+        <br>
+        <label for="txtDocumentoSinValidar"> Documento:</label>
+        <br>
+        <input type="text" id="txtDocumentoSinValidar">
+        <br>
+        <br>
+        <input type="button" value="Validar" id="btnValidar">
+        <br>
+        <br>
+        <input type="button" value="Reasignar" id="btnReasignar">
+        <br>
+        <br>
+        <table border="1">
+          <thead>
+            <tr>
+              <th> NOMBRE </th>
+              <th> APELLIDO </th>
+              <th> DOCUMENTO </th>
+              <th> VALIDACION </th>
+            </tr>
+          </thead>
+          <tbody id="tblPersonas">
+          </tbody>
+        </table>
+        <p id="pValidacion"></p>
+      </div>
+      <div id="seccionEstadisticasCensistas" class="seccion">
+        
+        <label for="slcDeptoEstadisticasCensista"> Departamento: </label>
+        <br>
+        <p id="totalCensados"></p>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Departamento</th>
+              <th>CantidadPersonasCensadas</th>
+            </tr>
+          </thead>
+          <tbody id="tblEstadisticasCenistas">
+          </tbody>
+        </table>
+        <p id="pendientesValidarDatos"></p>
+        <select name="slcDeptoEstadisticasCensista" id="slcDeptoEstadisticasCensista">
+          <option value="sel"> Seleccionar...</option>
+          <option value="artigas"> ARTIGAS </option>
+          <option value="canelones"> CANELONES </option>
+          <option value="cerro largo"> CERRO LARGO </option>
+          <option value="colonia"> COLONIA </option>
+          <option value="durazno"> DURAZNO </option>
+          <option value="flores"> FLORES </option>
+          <option value="florida"> FLORIDA </option>
+          <option value="lavalleja"> LAVALLEJA</option>
+          <option value="maldonado"> MALDONADO </option>
+          <option value="montevideo"> MONTEVIDEO </option>
+          <option value="paysandu"> PAYSANDU </option>
+          <option value="rio negro"> RIO NEGRO </option>
+          <option value="rivera"> RIVERA </option>
+          <option value="rocha"> ROCHA </option>
+          <option value="salto"> SALTO </option>
+          <option value="san jose"> SAN JOSE </option>
+          <option value="soriano"> SORIANO </option>
+          <option value="tacuarembo"> TACUAREMBO </option>
+          <option value="treinta y tres"> TREINTA Y TRES </option>
+        </select>
+        <input type="button" value="Ver estadisticas" id="btnVerEstadisticas">
+        <table border="1">
+          <thead>
+            <tr>
+              <th>porcentajeMenoresEdad</th>
+              <th>porcentajeMayoresEdad</th>
+            </tr>
+          </thead>
+          <tbody id="tblMenoresMayoresDepto">
+          </tbody>
+        </table>
+
+
+      </div>
+      <div id="seccionEstadisticasGeneral" class="seccion">
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Departamento</th>
+              <th>Estudian</th>
+              <th>No trabajan:</th>
+              <th>Dependiente o Independientes</th>
+              <th>Porcentaje del total de censados</th>
+            </tr>
+          </thead>
+          <tbody id="tblEstadisticasGeneral">
+          </tbody>
+        </table>
+      </div>
+      <div id="seccionReasignarPersona" class="seccion">
+        <label for="txtDocumentoReasignar"> Ingrese documento de persona a reasignar </label>
+        <br>
+        <br>
+        <input type="text" id="txtDocumentoReasignar">
+        <br>
+        <br>
+        <input type="button" value="Reasignar" id="btnReasignar">
+        <br>
+        <p id="pCambioContrasenia"></p>
+      </div>
+
+    </div><!-- FIN CONTENIDO -->
+    <div id="pie">
+      <a href="https://www.ort.edu.uy">Universidad ORT</a>
+      <p>Facundo Grau</p>
+      <p>Hernan Acosta</p>
+    </div><!-- FIN PIE -->
+  </div><!-- FIN CONTENEDOR -->
+
+  <script src="js/codigo.js"></script>
+</body>
+
+</html>
